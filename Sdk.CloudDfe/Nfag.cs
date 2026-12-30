@@ -31,6 +31,11 @@ namespace Sdk.CloudDfe
             var resp = await _client.Send("POST", "/nfag/cancela", payload);
             return resp;
         }
+        public async Task<Dictionary<string, object>> Substitui(Dictionary<string, object> payload)
+        {
+            var resp = await _client.Send("POST", "/nfag/substitui", payload);
+            return resp;
+        }
         public async Task<Dictionary<string, object>> Busca(Dictionary<string, object> payload)
         {
             var resp = await _client.Send("POST", "/nfag/busca", payload);
